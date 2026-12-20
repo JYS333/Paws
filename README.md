@@ -4,7 +4,7 @@ Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪
 
 | 设备 | 下载 |
 | --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.1](https://github.com/JYS333/Paws/releases/download/v0.5.1/Paws_0.5.1_macos_apple-silicon.dmg)** |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.0](https://github.com/JYS333/Paws/releases/download/v0.5.0/Paws_0.5.0_macos_apple-silicon.dmg)** |
 | Intel 芯片 Mac | 后续开放 |
 | Windows x64 绿色版 | 后续开放 |
 
