@@ -1,47 +1,113 @@
-# Paws
+![Paws · 陪你敲键盘的桌面小伙伴](assets/readme/hero.png)
 
-一款免费、无广告的桌面陪伴应用：你敲键盘、移动鼠标时，TA 会伸出爪子跟着你互动。
+Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪；你移动鼠标，它的目光和爪子也会跟过去。
 
-本仓库只用于发布官方安装包和历史版本，不公开应用源代码。
+| 设备 | 下载 |
+| --- | --- |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.1](https://github.com/JYS333/Paws/releases/download/v0.5.1/Paws_0.5.1_macos_apple-silicon.dmg)** |
+| Intel 芯片 Mac | 后续开放 |
+| Windows x64 绿色版 | 后续开放 |
 
-## 下载
+打开 DMG，把 **Paws** 拖进「应用程序」即可。历史版本与更新说明见 [Releases](https://github.com/JYS333/Paws/releases)。
 
-请根据自己的电脑选择对应文件：
+## 第一次使用
 
-| 设备 | 当前版本 | 下载 |
-| --- | --- | --- |
-| Apple 芯片 Mac（M 系列） | v0.5.0 | [下载 DMG](https://github.com/JYS333/Paws/releases/download/v0.5.0/Paws_0.5.0_macos_apple-silicon.dmg) |
-| Intel 芯片 Mac | 后续支持 | 暂未开放 |
-| Windows x64 绿色版 | 后续支持 | 暂未开放 |
+1. 打开下载的 DMG，把 **Paws** 拖进「应用程序」，再从那里启动。
+2. 按提示打开 Mac 的「系统设置 → 隐私与安全性 → 输入监控」，允许 Paws 识别键鼠动作。macOS 12 可在「系统偏好设置 → 安全性与隐私 → 隐私」中找到「输入监控」。如系统提示，请退出并重新打开 Paws。
+3. 试着敲几个字。看到小爪子跟着落下，就设置好了。
 
-文件名带有 update.tar.gz 的归档和 latest.json 由 Paws 的应用内更新器自动使用，**不需要手动下载**。普通用户只需下载表中的 DMG。
+**拖动桌宠**可以挪位置。**右键点桌宠**，或点菜单栏里的爪印图标，选择「打开设置」。
 
-[查看全部版本与更新说明](https://github.com/JYS333/Paws/releases)
+## 在桌边，它会做什么？
 
-## 安装
+<table>
+<tr>
+<td align="center" width="50%"><img src="assets/readme/typing.gif" width="380" alt="蓝暹罗跟着打字，脸旁冒出喵喵气泡"><br><b>陪你打字</b><br>开启拟声气泡，猫咪冒出「喵」，狗狗冒出「汪」。</td>
+<td align="center" width="50%"><img src="assets/readme/mouse.gif" width="380" alt="边牧用爪子握着鼠标，视线随之移动"><br><b>跟着鼠标</b><br>一只爪子握着鼠标，另一只还能帮你敲键盘。</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/readme/nap.gif" width="380" alt="奶牛猫闭眼打盹"><br><b>打个小盹</b><br>键鼠闲下来，它也会眯一会儿。</td>
+<td align="center"><img src="assets/readme/guard.gif" width="380" alt="三花猫抬起前爪捂住眼睛"><br><b>捂住眼睛</b><br>遇到密码输入或指定的回避应用，它会停下来捂住眼睛。</td>
+</tr>
+</table>
 
-1. 下载对应芯片的 DMG。
-2. 打开 DMG，把 **Paws** 拖入“应用程序”。
-3. 从“应用程序”启动 Paws。首次使用时，请按应用内提示在“系统设置 → 隐私与安全性 → 输入监控”中开启 Paws。
+## 今天谁来值班？
 
-Intel Mac 暂时不能通过 Rosetta 运行当前版本；请等待后续提供的原生 Intel 安装包。Windows 版本开放后也会在本页列出。
+在「设置 → 桌宠」里挑一只喜欢的猫咪或狗狗。开启「自动轮岗」，设好间隔，它们就会依次来接班。有的会凑过来蹭蹭，有的会先弓起背，朝对方哈气。
 
-## 检查更新
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/readme/cast/maimai.webp" width="240" alt="蓝暹罗"><br>蓝暹罗</td>
+<td align="center" width="33%"><img src="assets/readme/cast/coal.webp" width="240" alt="黑猫"><br>黑猫</td>
+<td align="center" width="33%"><img src="assets/readme/cast/calico.webp" width="240" alt="三花猫"><br>三花</td>
+</tr>
+<tr>
+<td align="center"><img src="assets/readme/cast/white.webp" width="240" alt="白猫"><br>白猫</td>
+<td align="center"><img src="assets/readme/cast/cow.webp" width="240" alt="奶牛猫"><br>奶牛</td>
+<td align="center"><img src="assets/readme/cast/collie.webp" width="240" alt="边牧"><br>边牧</td>
+</tr>
+</table>
 
-Paws 0.5.0 及以上版本内置更新功能。打开“设置 → 关于 → 应用更新”，点击“检查更新”。
+<p align="center"><sub>先放出六位。还有几位留在桌边，等你慢慢遇见。</sub></p>
 
-- 只有主动点击时才会连接更新服务，不会在后台自动检查。
-- 发现新版本后先显示版本和更新说明，确认后才下载。
-- 下载完成后会校验更新签名；安装完成后可以自行选择何时重启。
-- 更新包使用独立签名验证，正式版本同时经过 Apple Developer ID 签名与公证。
+## 常用设置
 
-如果暂时无法检查更新，请先确认网络能够访问 GitHub，再稍后重试。当前版本不会因此失效。
+| 想做什么 | 在「设置」里找到 |
+| --- | --- |
+| 调整大小、开关猫咪的呼噜声 | 桌宠 → 桌宠大小 / 猫猫的呼噜声 |
+| 直接点击桌宠背后的窗口 | 桌面与显示 → 鼠标穿透 |
+| 让桌宠在不同桌面都出现 | 桌面与显示 → 跨桌面显示 |
+| 开会或看视频时让桌宠退到窗口后面 | 桌面与显示 → 不打扰的应用 → 添加应用 |
+| 登录 Mac 后自动启动 | 桌面与显示 → 开机自动启动 |
+| 关闭气泡，或切换拟声和真实键名 | 键鼠同步 → 按键气泡 |
+| 暂时停止跟随键盘和鼠标 | 键鼠同步 → 暂停键鼠同步 |
 
-## 版本规则
+## 输入隐私与屏幕共享
 
-- **Apple 芯片 Mac**：安装包使用 macos_apple-silicon，更新归档使用同名前缀并注明 update。
-- **Intel Mac**：后续使用独立的 macos_intel 安装包。
-- **Windows**：后续提供 windows_x64_portable.zip 绿色版。
-- 每个正式版本的安装包和历史记录都保留在 Releases。
+Paws 需要「输入监控」权限，才能在你使用其他应用时跟随键鼠动作。Paws 不保存你的打字内容。**如果选择了「真实键名」，旁人仍可能从屏幕上的气泡看到你按了哪些键。**
 
-本仓库不会上传 Paws 的 TypeScript、Rust 或其他应用源码。
+以下选项都在「设置 → 键鼠同步」里。
+
+- **隐私模式**会隐藏键帽文字和具体按键反馈，保留双爪轻拍的动作。
+- **自动捂眼保护**会在检测到受保护的输入状态或触发「回避应用」规则时暂停跟随。可以选择仅在应用位于前台时回避，或在它运行期间一直回避。
+- **手动捂眼**适合录屏、共享屏幕或输入敏感信息。自动检测可能覆盖不到所有密码框，建议提前手动开启，也可以设置「捂眼快捷键」。
+
+「不打扰的应用」只改变窗口前后顺序。需要停止键鼠反馈时，请用捂眼或暂停同步。
+
+## 常见问题
+
+**不知道自己的 Mac 用哪种芯片？**  
+点屏幕左上角的苹果菜单，选择「关于本机」。如果「芯片」一栏写着 Apple M 系列，就可以安装。显示 Intel 处理器的机型暂不支持。
+
+**桌宠不动了？**  
+先看看它是否正在捂眼。再打开「设置 → 键鼠同步」，确认「暂停键鼠同步」已关闭，并查看「全局键鼠监听」的状态。若显示「需要重启」，请完全退出 Paws 后重新打开。
+
+**找不到桌宠，或者点不到它？**  
+通过菜单栏爪印图标打开「设置 → 桌面与显示」。确认「显示TA」已开启，再点「找回TA的位置」，它会回到主屏幕右下角。想重新拖动它，请先关闭「鼠标穿透」。
+
+**怎么更新？**  
+打开「设置 → 关于 → 应用更新」，点「检查更新」。Paws 只在你点击时检查新版本，确认后才会下载。如果连接失败，可以稍后重试，或到[官方发布页](https://github.com/JYS333/Paws/releases)手动下载。
+
+## 灵感来源
+
+Paws 桌宠应用的创作灵感来自抖音博主「米粒」的作品《有人能get到吗🐱》。
+
+## 认识麦麦
+
+<table>
+<tr>
+<td width="32%" align="center"><img src="assets/readme/maimai-photo.webp" width="205" alt="作者的蓝重点暹罗猫麦麦"></td>
+<td><b>麦麦</b>，一只蓝重点暹罗猫，出生于 2022 年 2 月 14 日。<br><br>眼睛深蓝，特别黏人。最爱吃虾仁，打起呼噜来像台小拖拉机。</td>
+</tr>
+</table>
+
+<details>
+<summary>请麦麦吃罐罐</summary>
+<p align="center">
+<img src="assets/readme/support-code.jpg" width="180" alt="麦麦的微信赞赏码"><br>
+微信扫一扫 · 自愿赞赏<br>
+<sub>未成年人禁止打赏，打赏属于自愿行为，与功能无关</sub>
+</p>
+</details>
+
+<p align="center"><sub>愿你敲完这一阵，转头就有一小团陪伴在桌边。</sub></p>
