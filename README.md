@@ -4,11 +4,13 @@ Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪
 
 | 设备 | 下载 |
 | --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.2](https://github.com/JYS333/Paws/releases/download/v0.5.2/Paws_0.5.2_macos_apple-silicon.dmg)** |
-| Intel 芯片 Mac | **[下载 Paws 0.5.2](https://github.com/JYS333/Paws/releases/download/v0.5.2/Paws_0.5.2_macos_intel.dmg)** |
-| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.2](https://github.com/JYS333/Paws/releases/download/v0.5.2/Paws_0.5.2_windows_x64_portable.zip)** |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_macos_apple-silicon.dmg)** |
+| Intel 芯片 Mac | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_macos_intel.dmg)** |
+| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_windows_x64_portable.zip)** |
 
 Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [Releases](https://github.com/JYS333/Paws/releases)。
+
+当前版本为 **Paws 0.5.3**，[查看本次更新说明](https://github.com/JYS333/Paws/releases/tag/v0.5.3)。
 
 ## 第一次使用
 
@@ -16,7 +18,7 @@ Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解
 2. Mac 按提示在「系统设置 → 隐私与安全性 → 输入监控」允许 Paws；Windows 不需要额外授权，请勿只把程序单独拖出文件夹。
 3. 试着敲几个字或移动鼠标。看到小爪子跟着动作，就设置好了。
 
-**拖动桌宠**可以挪位置。**右键点桌宠**，或点 Mac 菜单栏 / Windows 系统托盘里的爪印图标，选择「打开设置」。
+**按住键盘拖动**可以挪位置；**按住宠物揉搓**会让它闭眼，开启呼噜声后，猫咪还会发出呼噜声。**右键点桌宠**，或点 Mac 菜单栏 / Windows 系统托盘里的爪印图标，选择「打开设置」。
 
 ## 在桌边，它会做什么？
 
