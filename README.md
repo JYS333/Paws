@@ -2,15 +2,15 @@
 
 Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪；你移动鼠标，它的目光和爪子也会跟过去。
 
-| 设备 | 下载 |
-| --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_macos_apple-silicon.dmg)** |
-| Intel 芯片 Mac | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_macos_intel.dmg)** |
-| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.3](https://github.com/JYS333/Paws/releases/download/v0.5.3/Paws_0.5.3_windows_x64_portable.zip)** |
+| 设备 | 国内下载（推荐） | GitHub 备用 |
+| --- | --- | --- |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.4](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.4/Paws_0.5.4_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.4/Paws_0.5.4_macos_apple-silicon.dmg) |
+| Intel 芯片 Mac | **[下载 Paws 0.5.4](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.4/Paws_0.5.4_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.4/Paws_0.5.4_macos_intel.dmg) |
+| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.4](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.4/Paws_0.5.4_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.4/Paws_0.5.4_windows_x64_portable.zip) |
 
-Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [Releases](https://github.com/JYS333/Paws/releases)。
+Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [国内镜像 Releases](https://gitee.com/jiayi-sun/paws/releases) 或 [GitHub Releases](https://github.com/JYS333/Paws/releases)。
 
-当前版本为 **Paws 0.5.3**，[查看本次更新说明](https://github.com/JYS333/Paws/releases/tag/v0.5.3)。
+当前版本为 **Paws 0.5.4**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.5.4)：大幅优化 Paws 的运行性能。
 
 ## 第一次使用
 
@@ -88,7 +88,7 @@ Mac 首次使用需要「输入监控」权限；Windows 使用系统输入接�
 通过 Mac 菜单栏或 Windows 系统托盘中的爪印图标打开「设置 → 桌面与显示」。确认「显示TA」已开启，再点「找回TA的位置」，它会回到主屏幕右下角。想重新拖动它，请先关闭「鼠标穿透」。
 
 **怎么更新？**  
-打开「设置 → 关于 → 应用更新」，点「检查更新」。Paws 只在你点击时检查新版本，确认后才会下载。如果连接失败，可以稍后重试，或到[官方发布页](https://github.com/JYS333/Paws/releases)手动下载。
+打开「设置 → 关于 → 应用更新」，点「检查更新」。Paws 只在你点击时检查新版本，确认后才会下载。新版会优先使用国内镜像，失败时回退 GitHub；也可以到[国内下载页](https://gitee.com/jiayi-sun/paws/releases)或 [GitHub 发布页](https://github.com/JYS333/Paws/releases)手动下载。
 
 ## 灵感来源
 
