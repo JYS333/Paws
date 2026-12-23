@@ -4,13 +4,13 @@ Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪
 
 | 设备 | 国内下载（推荐） | GitHub 备用 |
 | --- | --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.6](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.6/Paws_0.5.6_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.6/Paws_0.5.6_macos_apple-silicon.dmg) |
-| Intel 芯片 Mac | **[下载 Paws 0.5.6](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.6/Paws_0.5.6_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.6/Paws_0.5.6_macos_intel.dmg) |
-| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.6](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.6/Paws_0.5.6_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.6/Paws_0.5.6_windows_x64_portable.zip) |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_macos_apple-silicon.dmg) |
+| Intel 芯片 Mac | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_macos_intel.dmg) |
+| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_windows_x64_portable.zip) |
 
 Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [国内镜像 Releases](https://gitee.com/jiayi-sun/paws/releases) 或 [GitHub Releases](https://github.com/JYS333/Paws/releases)。
 
-当前版本为 **Paws 0.5.6**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.5.6)：修复了一些问题。
+当前版本为 **Paws 0.5.7**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.5.7)：新增 deepseek-大肥鱼、chatgpt-龙娘，优化性能表现。
 
 ## 第一次使用
 
@@ -35,7 +35,7 @@ Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解
 
 ## 今天谁来值班？
 
-在「设置 → 桌宠」里挑一只喜欢的猫咪或狗狗。开启「自动轮岗」，设好间隔，它们就会依次来接班。有的会凑过来蹭蹭，有的会先弓起背，朝对方哈气。
+在「设置 → 桌宠」里挑一只喜欢的猫咪、狗狗或 AI 娘。开启「自动轮岗」，设好间隔，它们就会依次来接班。有的会凑过来蹭蹭，有的会先弓起背，朝对方哈气。
 
 <table>
 <tr>
@@ -61,7 +61,7 @@ Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解
 | 让桌宠在不同桌面都出现 | 桌面与显示 → 跨桌面显示 |
 | 开会或看视频时让桌宠退到窗口后面 | 桌面与显示 → 不打扰的应用 → 添加应用 |
 | 登录后自动启动 | 桌面与显示 → 开机自动启动 |
-| 关闭气泡，或切换拟声和真实键名 | 键鼠同步 → 按键气泡 |
+| 关闭气泡，或在猫狗之间切换拟声和真实键名（AI 娘自动禁用） | 键鼠同步 → 按键气泡 |
 | 暂时停止跟随键盘和鼠标 | 键鼠同步 → 暂停键鼠同步 |
 
 ## 输入隐私与屏幕共享
