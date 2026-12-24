@@ -4,13 +4,13 @@ Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪
 
 | 设备 | 国内下载（推荐） | GitHub 备用 |
 | --- | --- | --- |
-| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_macos_apple-silicon.dmg) |
-| Intel 芯片 Mac | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_macos_intel.dmg) |
-| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.7](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.7/Paws_0.5.7_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.7/Paws_0.5.7_windows_x64_portable.zip) |
+| Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.5.8](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.8/Paws_0.5.8_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.8/Paws_0.5.8_macos_apple-silicon.dmg) |
+| Intel 芯片 Mac | **[下载 Paws 0.5.8](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.8/Paws_0.5.8_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.8/Paws_0.5.8_macos_intel.dmg) |
+| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.8](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.8/Paws_0.5.8_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.8/Paws_0.5.8_windows_x64_portable.zip) |
 
 Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [国内镜像 Releases](https://gitee.com/jiayi-sun/paws/releases) 或 [GitHub Releases](https://github.com/JYS333/Paws/releases)。
 
-当前版本为 **Paws 0.5.7**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.5.7)：新增 deepseek-大肥鱼、chatgpt-龙娘，优化性能表现。
+当前版本为 **Paws 0.5.8**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.5.8)：更新喝水提醒功能，修复一些已知问题。
 
 ## 第一次使用
 
