@@ -1,15 +1,15 @@
 {
-  "version": "0.5.10",
-  "notes": "修复 Mac 桌宠在长时间休眠后无法拖动，以及拖动时位置跳动的问题。\n优化应用更新体验，后续 Mac 与 Windows 可按各自版本独立更新。",
-  "pub_date": "2026-12-25T02:34:44Z",
+  "version": "0.6.0",
+  "notes": "- 新增鼠标跟随模式！",
+  "pub_date": "2026-12-26T09:48:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdStuVENnZWFXd2xaZVNZN3BkbS9TaDlzT3VTRnhXUmlqU0dVaGJzWllvMjlLek1FbjNoZjVHWnpNWjF4SUZOaWZ4Nml4ZFI1TGlVVU1ueVVKaXJGR0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2MDg0CWZpbGU6UGF3c18wLjUuMTBfbWFjb3NfYXBwbGUtc2lsaWNvbi11cGRhdGUudGFyLmd6CXZlcnNpb246MC41LjEwCndFZ29SNkhETkpPTDVaM2ROV29DQlIxOVFUbXdiSDB1aVBJWWRuVys2TExHa2Y1ZVRRU1pYcXZwdXZVUFNyVXErVG9jVS9TVEh3dWlleXQzckloSkRRPT0K",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.5.10/Paws_0.5.10_macos_apple-silicon-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXpPWmI2S2tXeEZPVU5BWm93cHBkQVZPTjk4dVYrd3pwbE9NcVlZQTZnL3U1QU5lbXhBMHhhUEFkQ1pTM1FmMyt6NUNyMmtvRndURGVaeDN4MjMrQ0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc4NDk5CWZpbGU6UGF3c18wLjYuMF9tYWNvc19hcHBsZS1zaWxpY29uLXVwZGF0ZS50YXIuZ3oJdmVyc2lvbjowLjYuMApwaytiMW9NbnJKdTRFTTduWk13ZllSRjUzakNKNFg3N1FGb1RmNlBsODlScExKWnpHUHpZUEhUVEVLbk4rc3Y5dC9yK2kzNkx6SmJwTldyWmMxbElEdz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.0/Paws_0.6.0_macos_apple-silicon-update.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdStZL1VNUU5nM21ZVWR0T0l3TTlweE5mcHlYTGFGVE00c0pCcUxWYS9Cb3VDaFp1b3pxMVZuMG9iT3pKMTF1QzNDMHcweHlYdVFVczd6WTVteisrN1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2MTE2CWZpbGU6UGF3c18wLjUuMTBfbWFjb3NfaW50ZWwtdXBkYXRlLnRhci5negl2ZXJzaW9uOjAuNS4xMApnelVLb3EwRW84Y0ZmVU40enoyalBMS0FZNTZ2eFRvdWRWWkdWVzlXZW9RYmVaL1ZqR3Q2N2s0NkhsRGtQcG12RUNTaFFySmtUSDZNMzVOcVJ3Qm5Ddz09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.5.10/Paws_0.5.10_macos_intel-update.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXpzWWFqU0t2OFJNVytGdlZIV3Ard3lydC9mRllqcmFtRzR0OWtsUXU1blFUY1JyZEJwT3pVMGd3QVBrQXdUeVFOMW1qakV3aG1RZ2hqZFhTSjFWT2drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjc4NTAwCWZpbGU6UGF3c18wLjYuMF9tYWNvc19pbnRlbC11cGRhdGUudGFyLmd6CXZlcnNpb246MC42LjAKTTZHVVlqWmRFOTdlKzZjaWxpKzR0N1VoWEdvMEZoMzRjZmVydFNucXQvRWxLSjdDV2NhNzVyRk56VERjdXpPZW93aDl0cHNMRjBSaGUwdGhyTjFBQ0E9PQo=",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.0/Paws_0.6.0_macos_intel-update.tar.gz"
     }
   }
 }
