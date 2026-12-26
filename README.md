@@ -6,11 +6,11 @@ Paws 是一款免费、无广告的桌宠应用。你敲键盘，它跟着伸爪
 | --- | --- | --- |
 | Apple 芯片 Mac（M 系列，macOS 12 及以上） | **[下载 Paws 0.6.0](https://gitee.com/jiayi-sun/paws/releases/download/v0.6.0/Paws_0.6.0_macos_apple-silicon.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.6.0/Paws_0.6.0_macos_apple-silicon.dmg) |
 | Intel 芯片 Mac | **[下载 Paws 0.6.0](https://gitee.com/jiayi-sun/paws/releases/download/v0.6.0/Paws_0.6.0_macos_intel.dmg)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.6.0/Paws_0.6.0_macos_intel.dmg) |
-| Windows 10/11 64 位绿色版 | **[下载 Paws 0.5.10](https://gitee.com/jiayi-sun/paws/releases/download/v0.5.10/Paws_0.5.10_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.5.10/Paws_0.5.10_windows_x64_portable.zip) |
+| Windows 10/11 64 位绿色版 | **[下载 Paws 0.6.1](https://gitee.com/jiayi-sun/paws/releases/download/v0.6.1/Paws_0.6.1_windows_x64_portable.zip)** | [GitHub 下载](https://github.com/JYS333/Paws/releases/download/v0.6.1/Paws_0.6.1_windows_x64_portable.zip) |
 
 Mac 请打开 DMG，把 **Paws** 拖进「应用程序」；Windows 请完整解压 ZIP，再运行 `Paws\Paws.exe`。历史版本与更新说明见 [国内镜像 Releases](https://gitee.com/jiayi-sun/paws/releases) 或 [GitHub Releases](https://github.com/JYS333/Paws/releases)。
 
-Mac 当前版本为 **Paws 0.6.0**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.6.0)：新增鼠标跟随模式！Windows 当前版本为 **Paws 0.5.10**。
+Mac 当前版本为 **Paws 0.6.0**，[查看本次更新说明](https://gitee.com/jiayi-sun/paws/releases/tag/v0.6.0)：新增鼠标跟随模式！Windows 当前版本为 **Paws 0.6.1**。
 
 ## 第一次使用
 
