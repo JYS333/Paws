@@ -1,11 +1,11 @@
 {
-  "version": "0.5.10",
-  "notes": "修复 Mac 桌宠在长时间休眠后无法拖动，以及拖动时位置跳动的问题。\n优化应用更新体验，后续 Mac 与 Windows 可按各自版本独立更新。",
-  "pub_date": "2026-12-25T02:34:44Z",
+  "version": "0.6.1",
+  "notes": "- 新增鼠标跟随模式！",
+  "pub_date": "2026-12-26T10:26:26Z",
   "platforms": {
     "windows-x86_64-portable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdXdFekloUzRsTjhjSHEyM0hBOFZoOE9DRFpjcUl6VjhMazFPNUR0MGdlTGthRkhoL3kyS211MllDaHdldlRLT1F1K2tiWmRMRCtDZ1NkUXM0UjJNbmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2MTIwCWZpbGU6UGF3c18wLjUuMTBfd2luZG93c194NjRfcG9ydGFibGUuemlwCXZlcnNpb246MC41LjEwCjkxazBWL0F1UWtrOFZhR0QzWE9BRzljaWxKdDlqT0hETStNR1J6QVhpenZuQ3NHUG0yR1lqS01YNzltaDJCNmoxVzN4eUt3RG5sRUFaSXF4Q01aMEJBPT0K",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.5.10/Paws_0.5.10_windows_x64_portable.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTJIM09SNktJVnNFRjJKck8xMFh4WGNOM3VEVGlCQnhncWZYY3lSdm1MUmgrcEd4UVd1Y01zUXV4czFyT09VRDR3NUZjNk5naW03NUVXRHhFK0RybkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgwNzg2CWZpbGU6UGF3c18wLjYuMV93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuMQpDQkZiR1U1QkQva0lpc1ZiODNFanJSVlhxWU9MSGx5V2hIOE9tbHhITWdadkVlN0E2TnlZcEovQTVlajVZZ2RDZU1BOXJDQWVib1dXNDA3SW44bUVDZz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.1/Paws_0.6.1_windows_x64_portable.zip"
     }
   }
 }
