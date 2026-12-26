@@ -1,11 +1,11 @@
 {
-  "version": "0.6.2",
-  "notes": "修复并完善 Windows 鼠标跟随模式：\n\n- 桌面陪伴与鼠标跟随可以正常双向切换，返回桌面后恢复原来的角色、位置和大小。\n- 鼠标跟随支持实时追踪、暂停休息、恢复追赶、途中反向和多显示器/DPI 坐标换算。\n- 修复切换失败后可能残留跟随状态的问题，失败时会恢复桌面宠物的位置、穿透、显隐和托盘偏好。\n- 保留现有桌面宠物造型、动画与桌面模式行为。",
-  "pub_date": "2026-12-26T10:59:37Z",
+  "version": "0.6.3",
+  "notes": "修复并完善 Windows 鼠标跟随模式：\n\n- 修复桌面陪伴切到鼠标跟随时可能出现的短暂闪帧，让末帧与小小猫首帧连续交接。\n- 修正 Windows 的窗口中心、指针和局部绘制坐标，多显示器及混合 DPI 下定位更准确。\n- 统一普通跟随、动画路线、暂停恢复和对账的坐标与窗口控制。\n- 改善切换失败时的原生状态回滚，恢复桌面宠物的位置、穿透、显隐和托盘偏好。\n- 保留现有角色、动作、速度与桌面模式行为。",
+  "pub_date": "2026-12-26T11:25:56Z",
   "platforms": {
     "windows-x86_64-portable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdS93b1B5MDluR2tGNzZ3WkJjbWhnTEFmUDVGK2NWOUlmWTVOMDJhdnQ5eXRqR3RIaUFWRnhLVFN6OTJINjNVZVZHcXA3UzhnV2ZWQ1d5T2x3eHdUM1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgyNzc3CWZpbGU6UGF3c18wLjYuMl93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuMgpScE9HQlBwd2E3QjliOG1mQWZNbmxZUWt1dDBhNWNEL0RnRXlSYUp2Y01QQk1QL29PWWFMbGxDNk1hK0dkS1pQcGx3M2xhMExJRFRoT2h1UWVMWEVCZz09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.2/Paws_0.6.2_windows_x64_portable.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTVkMnlRdDc3NkxlR1dMQmNYLzFtdDl0TFhGMHdaYWkzbUQ4SE15YmJDUk40blVnaWxiSGxPQXlmeThvQzhhTzlnOXpxYjIyOGdzd1VUN1hSazV6N2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0MzU2CWZpbGU6UGF3c18wLjYuM193aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuMwovV2U2bW5pOFZjMUtEL0dFT1p0dkNNdEFoOU1mV3d0NkNMRTJnbDlvMy9jV25rcDgwU3hIa2dMaUZLRlRORC9TeG05VlNZdFY3VEdrS1hHVjg5djhBUT09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.3/Paws_0.6.3_windows_x64_portable.zip"
     }
   }
 }
