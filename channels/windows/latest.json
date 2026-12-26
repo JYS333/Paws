@@ -1,11 +1,11 @@
 {
-  "version": "0.6.3",
-  "notes": "修复并完善 Windows 鼠标跟随模式：\n\n- 修复桌面陪伴切到鼠标跟随时可能出现的短暂闪帧，让末帧与小小猫首帧连续交接。\n- 修正 Windows 的窗口中心、指针和局部绘制坐标，多显示器及混合 DPI 下定位更准确。\n- 统一普通跟随、动画路线、暂停恢复和对账的坐标与窗口控制。\n- 改善切换失败时的原生状态回滚，恢复桌面宠物的位置、穿透、显隐和托盘偏好。\n- 保留现有角色、动作、速度与桌面模式行为。",
-  "pub_date": "2026-12-26T11:25:56Z",
+  "version": "0.6.4",
+  "notes": "修复 Windows 更新后仍停留在旧版本的问题，并改善各平台启动体验：\n\n- 修复 Windows 绿色版更新失败后回到旧版本的问题，后续更新可正常替换安装。\n- 启动时先应用已保存的角色与引导状态，避免短暂显示默认蓝暹罗及重复出现顶部提示。\n- 保留现有角色造型、动作轨迹、动画时长与步态。",
+  "pub_date": "2026-12-26T12:09:11Z",
   "platforms": {
     "windows-x86_64-portable": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTVkMnlRdDc3NkxlR1dMQmNYLzFtdDl0TFhGMHdaYWkzbUQ4SE15YmJDUk40blVnaWxiSGxPQXlmeThvQzhhTzlnOXpxYjIyOGdzd1VUN1hSazV6N2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg0MzU2CWZpbGU6UGF3c18wLjYuM193aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuMwovV2U2bW5pOFZjMUtEL0dFT1p0dkNNdEFoOU1mV3d0NkNMRTJnbDlvMy9jV25rcDgwU3hIa2dMaUZLRlRORC9TeG05VlNZdFY3VEdrS1hHVjg5djhBUT09Cg==",
-      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.3/Paws_0.6.3_windows_x64_portable.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSGo0OUk0QW5kdTdmQUNucHEwZXl0dE1mVUgwZldHY3NOa3FSVGozTjhNOGVJYTgxeWxycUczbEhLcVQvUlNsaEYzbzNMRFd0c3VqN2wwTkI3SzVVSFJCdzg4Tzd5SVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mjg2OTYwCWZpbGU6UGF3c18wLjYuNF93aW5kb3dzX3g2NF9wb3J0YWJsZS56aXAJdmVyc2lvbjowLjYuNApxSDhzWnVhdXcxKzJsRXhRSDEvdTIxWFRKSXdORHkwRHlXM1RFTFVrcTM2UFd6RE92ZHlvVCt2VkVLZWhJMkZvQlNCZW5PRmpZSHM2LzlUblVhclZCdz09Cg==",
+      "url": "https://github.com/JYS333/Paws/releases/download/v0.6.4/Paws_0.6.4_windows_x64_portable.zip"
     }
   }
 }
